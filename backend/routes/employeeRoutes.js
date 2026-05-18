@@ -1,0 +1,36 @@
+const express = require("express");
+
+const router = express.Router();
+
+const {
+
+  addEmployee,
+  getEmployees,
+  searchEmployee,
+  updateEmployee,
+  deleteEmployee
+
+} = require("../controllers/employeeController");
+
+
+// Add Employee
+router.post("/", addEmployee);
+
+
+// Get All Employees
+router.get("/", getEmployees);
+
+
+// Search Employee
+router.get("/search", searchEmployee);
+
+
+// Update Employee
+router.put("/:id", updateEmployee);
+
+
+// Delete Employee
+router.delete("/:id", deleteEmployee);
+
+
+module.exports = router;
