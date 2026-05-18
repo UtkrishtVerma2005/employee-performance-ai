@@ -1,0 +1,228 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #1e3c72,
+    #2a5298
+  );
+
+  min-height: 100vh;
+
+  color: white;
+}
+
+.container{
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+h1{
+  margin: 20px 0;
+  font-size: 50px;
+  text-align: center;
+  font-weight: bold;
+}
+
+h2{
+  margin-bottom: 20px;
+}
+
+form{
+  background: rgba(255,255,255,0.1);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(12px);
+
+  width: 380px;
+
+  box-shadow:
+  0 8px 20px rgba(0,0,0,0.3);
+
+  transition: 0.3s;
+}
+
+form:hover{
+  transform: translateY(-5px);
+}
+
+input,
+select{
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 18px;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 12px;
+
+  background:
+  rgba(255,255,255,0.2);
+
+  color: white;
+
+  font-size: 15px;
+}
+
+select{
+  color: black;
+}
+
+input::placeholder{
+  color: #ddd;
+}
+
+button{
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    90deg,
+    #ff512f,
+    #dd2476
+  );
+
+  color: white;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover{
+  transform: scale(1.03);
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,0.3);
+}
+
+.employee-card{
+  background:
+  rgba(255,255,255,0.1);
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  margin-top: 25px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+  0 8px 20px rgba(0,0,0,0.3);
+
+  line-height: 1.8;
+
+  transition: 0.3s;
+}
+
+.employee-card:hover{
+  transform: translateY(-5px);
+}
+
+.navbar{
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+  background:
+  rgba(0,0,0,0.4);
+
+  padding: 20px 30px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  border-radius: 15px;
+
+  backdrop-filter: blur(10px);
+
+  margin-bottom: 30px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,0.3);
+}
+
+.navbar h2{
+  margin: 0;
+}
+
+.nav-links a{
+  color: white;
+
+  text-decoration: none;
+
+  margin-left: 25px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+  font-size: 17px;
+}
+
+.nav-links a:hover{
+  color: #ffcc70;
+}
+
+.recommendation-card{
+  background:
+  rgba(255,255,255,0.1);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+  0 8px 20px rgba(0,0,0,0.3);
+
+  margin-top: 30px;
+
+  line-height: 1.9;
+
+  font-size: 18px;
+}
+
+.recommendation-card h2{
+  color: #ffcc70;
+  margin-bottom: 20px;
+}
+
+::-webkit-scrollbar{
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: #ff512f;
+  border-radius: 10px;
+}
